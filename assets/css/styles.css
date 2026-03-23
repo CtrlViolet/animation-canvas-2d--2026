@@ -19,7 +19,7 @@
 /* Fondo General con Imagen y Glassmorphism */
 body.glassmorphism-bg {
     background: 
-        url('') center/cover fixed,
+        url('../images/frieren.jpeg') center/cover fixed,
         linear-gradient(135deg, 
             rgba(13, 30, 20, 0.88) 0%,
             rgba(45, 92, 45, 0.88) 50%,
@@ -762,4 +762,50 @@ p {
 canvas {
     max-width: 100%;
     height: auto;
+}
+
+/* ========================================
+   EFECTOS NEON PARA TEXTOS
+   ======================================== */
+
+/* Efecto neon para títulos principales */
+.neon-title {
+    color: #ffffff;
+    text-shadow: 
+        0 0 5px #4a8c4a,
+        0 0 10px #4a8c4a,
+        0 0 15px #4a8c4a,
+        0 0 20px #4a8c4a,
+        0 0 35px #4a8c4a;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Efecto neon sutil para subtítulos */
+.neon-subtitle {
+    color: #c8e6c8;
+    text-shadow: 
+        0 0 3px #7ab37a,
+        0 0 6px #7ab37a,
+        0 0 9px #7ab37a;
+    font-weight: 600;
+}
+
+/* Mejorar legibilidad de textos descriptivos con glow verde sutil */
+.text-description {
+    color: rgba(200, 230, 200, 0.95) !important;
+    text-shadow: 
+        0 0 2px rgba(74, 140, 74, 0.6),
+        0 0 4px rgba(74, 140, 74, 0.4);
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+/* Efecto neon para badges */
+.neon-badge {
+    color: #ffffff;
+    text-shadow: 
+        0 0 3px #4a8c4a,
+        0 0 6px #4a8c4a;
+    font-weight: 600;
 }
