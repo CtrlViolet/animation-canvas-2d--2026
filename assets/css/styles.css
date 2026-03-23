@@ -16,7 +16,7 @@
     --green-accent: #3d7f5f;
 }
 
-/* Fondo General con Imagen y Glassmorphism */
+/* Fondo General con Imagen y Glassmorphism  aquia ya esta la img */
 body.glassmorphism-bg {
     background: 
         url('../images/frieren.jpeg') center/cover fixed,
